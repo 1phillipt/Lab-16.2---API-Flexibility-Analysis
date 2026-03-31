@@ -1,0 +1,12 @@
+REST and GraphQL both help frontend talk to backend but they do it in different ways.In rest, sometimes you get too much data.
+Like if you call /users/1 it may send the whole user object even if you only need the name. This is called over-fetching.
+Under-fetching is when one endpoint does not give enough data, so the frontend has to make more requests, like one for user and another for posts.
+/GraphQL fix this by letting the client ask for only the exact fields it wants.
+So it can get name, posts, or anything needed in one request. This makes data fetching more exact and can lower extra network traffic too.
+REST usually has many endpoints like /users, /posts, /comments. Each one returns a fixed response from server.
+GraphQL usually use one endpoint, and the client sends a query saying what data it wants back.
+One big advantage of graphql is the typed schema. It clearly shows what types and fields exist. This helps frontend developers alot because it makes autocomplete, validation, docs, and understanding the api easier. 
+Less guessing, less mistakes.Caching is easier in REST. Because REST works better with normal HTTP caching like URLs, ETags, and cache-control. Browsers and cdn can cache it more easy.
+GraphQL is harder to cache because many different queries go to the same endpoint, so cache has to look at the query too not just URL.
+Still, graphql can be very useful in apps with complex data, like dashboards, mobile apps, or social media platforms. In those apps, different screens need different data, 
+so graphql gives more flexibility and can reduce extra requests.So overall- rest is better for simple and stable apis. GraphQL is better when you need flexible data fetching and more control from frontend.
